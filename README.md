@@ -1,92 +1,94 @@
-# Machine Learning: Regression, Classification and Clustering
+# Machine Learning — Algoritmos Clássicos
 
-## About the Project
+## Sobre o Projeto
 
-Academic project developed for the Artificial Intelligence course, exploring classical Machine Learning algorithms through regression, classification, and unsupervised learning techniques.
+Projeto acadêmico desenvolvido na disciplina de Inteligência Artificial da Universidade Federal do Rio Grande do Norte (UFRN), com foco na aplicação de algoritmos clássicos de Aprendizado de Máquina (Machine Learning) em problemas de regressão, classificação e aprendizado não supervisionado.
 
-The project investigates different approaches to data analysis, predictive modeling, dimensionality reduction, clustering, and model evaluation using real-world datasets.
+O projeto utiliza dois conjuntos de dados distintos para explorar técnicas de análise de dados, preparação de dados, modelagem preditiva, redução de dimensionalidade, agrupamento e avaliação de modelos.
 
-## Objectives
+## Objetivos
 
-- Explore and preprocess datasets.
-- Apply supervised learning algorithms for regression and classification.
-- Investigate unsupervised learning techniques for pattern identification and clustering.
-- Compare models using appropriate evaluation metrics.
-- Visualize and interpret experimental results.
+- Realizar análise exploratória e pré-processamento de dados.
+- Aplicar e comparar diferentes algoritmos de Aprendizado de Máquina.
+- Desenvolver modelos de regressão e classificação.
+- Explorar técnicas de aprendizado não supervisionado para identificação de padrões.
+- Aplicar métodos de redução de dimensionalidade.
+- Avaliar o desempenho dos modelos por meio de métricas apropriadas.
+- Visualizar e interpretar os resultados obtidos.
 
-## Machine Learning Approaches
+## Abordagens de Machine Learning
 
-### 1. Regression
+### 1. Regressão — California Housing
 
-Dataset: California Housing
+Aplicação de modelos de regressão ao conjunto de dados California Housing, com o objetivo de estimar valores medianos de imóveis a partir de características habitacionais e demográficas.
 
-Algorithms:
-- Linear Regression
-- Decision Tree Regressor
+**Algoritmos utilizados:**
+- Regressão Linear (Linear Regression)
+- Árvore de Decisão (Decision Tree Regressor)
 - Random Forest Regressor
 - XGBoost Regressor
-- Support Vector Regression (SVR)
-- Multi-Layer Perceptron (MLP)
+- Regressão por Vetores de Suporte (SVR)
+- Rede Neural MLP (Multi-Layer Perceptron)
 
-Evaluation metrics:
-- MAE
-- MSE
-- RMSE
-- R²
+**Métricas de avaliação:**
+- MAE (Erro Absoluto Médio)
+- MSE (Erro Quadrático Médio)
+- RMSE (Raiz do Erro Quadrático Médio)
+- R² (Coeficiente de Determinação)
 
-### 2. Classification
+### 2. Classificação — Dados Acadêmicos da UFRN
 
-Dataset: Public academic enrollment data from UFRN — 2019.2
+Aplicação de modelos de classificação utilizando dados públicos acadêmicos da UFRN, referentes ao período 2019.2, para análise e previsão da situação final dos estudantes a partir de indicadores acadêmicos iniciais.
 
-Algorithms:
-- Logistic Regression
-- Decision Tree Classifier
+**Classes analisadas:**
+- Aprovado
+- Reprovado
+- Evasão
+
+**Algoritmos utilizados:**
+- Regressão Logística (Logistic Regression)
+- Árvore de Decisão (Decision Tree Classifier)
 - Random Forest Classifier
 - XGBoost Classifier
 - Support Vector Classifier (SVC)
-- Multi-Layer Perceptron (MLP)
+- Rede Neural MLP (Multi-Layer Perceptron)
 
-The classification task investigates academic performance and student status, including Approved, Failed, and Dropout categories.
-
-Evaluation metrics:
-- Accuracy
-- Precision
-- Recall
+**Métricas de avaliação:**
+- Acurácia (Accuracy)
+- Precisão (Precision)
+- Revocação (Recall)
 - F1-Score
 - ROC-AUC
 
-### 3. Unsupervised Learning
+### 3. Aprendizado Não Supervisionado
 
-Techniques applied to both datasets:
+Aplicação de técnicas de aprendizado não supervisionado nos dois conjuntos de dados, buscando identificar padrões, estruturas e agrupamentos, sem depender diretamente de rótulos para a formação dos grupos.
 
-- Principal Component Analysis (PCA)
+**Técnicas utilizadas:**
+- PCA (Análise de Componentes Principais)
 - K-Means
 - DBSCAN
 
-Evaluation metrics:
+**Métricas de avaliação:**
 - Silhouette Score
-- Calinski-Harabasz Index
-- Davies-Bouldin Index
-
-Additional evaluation for clustering:
+- Índice Calinski-Harabasz
+- Índice Davies-Bouldin
 - Adjusted Rand Index (ARI)
 - Normalized Mutual Information (NMI)
 
-## Repository Structure
+## Estrutura do Repositório
 
 ```text
-.
+Machine-learning-classic-algorithms-IA/
+│
 ├── README.md
-├── requirements.txt
-├── datasets/
-│   └── README.md
-└── notebooks/
-    ├── README.md
-    ├── regressao_california_housing.ipynb
-    └── classificacao_e_clustering_ufrn.ipynb
+│
+├── classificacao_e_clustering_ufrn.ipynb
+│
+└── regressao_california_housing.ipynb
 ```
 
-## Technologies
+## Tecnologias e Ferramentas
 
 - Python
 - Pandas
@@ -95,13 +97,14 @@ Additional evaluation for clustering:
 - Seaborn
 - Scikit-learn
 - XGBoost
-- Google Colab / Jupyter Notebook
+- Jupyter Notebook
+- Google Colab
 
-## Academic Context
+## Contexto Acadêmico
 
-Course: DCA3606 — Artificial Intelligence  
-Institution: Universidade Federal do Rio Grande do Norte (UFRN)
+**Disciplina:** Inteligência Artificial  
+**Instituição:** Universidade Federal do Rio Grande do Norte (UFRN)
 
-## Authors
+---
 
-Academic project developed as part of the Artificial Intelligence course.
+Projeto acadêmico voltado à implementação, análise e comparação de algoritmos clássicos de Aprendizado de Máquina.
