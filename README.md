@@ -1,62 +1,107 @@
-# Classic Machine Learning Algorithms
+# Machine Learning: Regression, Classification and Clustering
 
-Projeto acadêmico desenvolvido na disciplina de Inteligência Artificial, com o objetivo de aplicar, treinar e comparar técnicas clássicas de Machine Learning em diferentes conjuntos de dados.
+## About the Project
 
-## Objetivo
+Academic project developed for the Artificial Intelligence course, exploring classical Machine Learning algorithms through regression, classification, and unsupervised learning techniques.
 
-Explorar o comportamento de diferentes algoritmos de aprendizado de máquina, avaliando seu desempenho em tarefas supervisionadas e não supervisionadas e analisando as diferenças entre os modelos aplicados.
+The project investigates different approaches to data analysis, predictive modeling, dimensionality reduction, clustering, and model evaluation using real-world datasets.
 
-## Aprendizado Supervisionado
+## Objectives
 
-### Regressão
+- Explore and preprocess datasets.
+- Apply supervised learning algorithms for regression and classification.
+- Investigate unsupervised learning techniques for pattern identification and clustering.
+- Compare models using appropriate evaluation metrics.
+- Visualize and interpret experimental results.
 
-Foram implementados e avaliados os seguintes algoritmos:
+## Machine Learning Approaches
 
+### 1. Regression
+
+Dataset: California Housing
+
+Algorithms:
 - Linear Regression
 - Decision Tree Regressor
 - Random Forest Regressor
 - XGBoost Regressor
 - Support Vector Regression (SVR)
-- Artificial Neural Network (MLP Regressor)
+- Multi-Layer Perceptron (MLP)
 
-### Classificação
+Evaluation metrics:
+- MAE
+- MSE
+- RMSE
+- R²
 
-Foram utilizados os seguintes modelos:
+### 2. Classification
 
+Dataset: Public academic enrollment data from UFRN — 2019.2
+
+Algorithms:
 - Logistic Regression
 - Decision Tree Classifier
 - Random Forest Classifier
 - XGBoost Classifier
-- Support Vector Machine (SVC)
-- Artificial Neural Network (MLP Classifier)
+- Support Vector Classifier (SVC)
+- Multi-Layer Perceptron (MLP)
 
-Todos os modelos de regressão e classificação foram treinados e avaliados nos dois conjuntos de dados utilizados no projeto.
+The classification task investigates academic performance and student status, including Approved, Failed, and Dropout categories.
 
-## Aprendizado Não Supervisionado
+Evaluation metrics:
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- ROC-AUC
 
-### Redução de dimensionalidade
+### 3. Unsupervised Learning
 
-- PCA (Principal Component Analysis)
+Techniques applied to both datasets:
 
-### Agrupamento
-
+- Principal Component Analysis (PCA)
 - K-Means
 - DBSCAN
 
-## Tecnologias e ferramentas
+Evaluation metrics:
+- Silhouette Score
+- Calinski-Harabasz Index
+- Davies-Bouldin Index
+
+Additional evaluation for clustering:
+- Adjusted Rand Index (ARI)
+- Normalized Mutual Information (NMI)
+
+## Repository Structure
+
+```text
+.
+├── README.md
+├── requirements.txt
+├── datasets/
+│   └── README.md
+└── notebooks/
+    ├── README.md
+    ├── regressao_california_housing.ipynb
+    └── classificacao_e_clustering_ufrn.ipynb
+```
+
+## Technologies
 
 - Python
 - Pandas
 - NumPy
-- Scikit-learn
-- XGBoost
 - Matplotlib
 - Seaborn
+- Scikit-learn
+- XGBoost
+- Google Colab / Jupyter Notebook
 
-## Metodologia
+## Academic Context
 
-O projeto envolve preparação dos dados, treinamento dos modelos, aplicação dos algoritmos, avaliação de desempenho e comparação dos resultados obtidos nos datasets.
+Course: DCA3606 — Artificial Intelligence  
+Institution: Universidade Federal do Rio Grande do Norte (UFRN)
 
-## Contexto acadêmico
+## Authors
 
-Projeto desenvolvido como atividade da segunda unidade da disciplina de Inteligência Artificial, em 2026.2.
+Academic project developed as part of the Artificial Intelligence course.
